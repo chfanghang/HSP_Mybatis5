@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="378e6a1d-b946-4b6a-801c-9ef8b62396b2" name="更改" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="servletXML式" />
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="customMavenHome" value="D:\Maven\apache-maven-3.8.8" />
+        <option name="localRepository" value="D:\Maven\repository" />
+        <option name="mavenHomeTypeForPersistence" value="CUSTOM" />
+        <option name="userSettingsFile" value="D:\Maven\apache-maven-3.8.8\conf\settings.xml" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="MavenRunner">
+    <option name="jreName" value="17" />
+    <option name="vmOptions" value="-DarchetypeCatalog=internal" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
+  <component name="ProjectId" id="330JJo0cW7sN6M20b7JGjPZMaUO" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;JUnit.EntityTest.findIdCardMapper.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.HeroMapperTest.addHero.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.HeroMapperTest.findHero.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.HeroMapperTest.selectHeroByIN.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.HeroMapperTest.selectHeroById.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.HeroMapperTest.updateHero.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.HusbandTest.insert.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.HusbandTest.selectHusbandById.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.IdenCardMapperAnnotaionTest.selectById.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MonkMapperTest.addMonk.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MonkMapperTest.delMonk.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MonkMapperTest.selectMonk.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MonkMapperTest.selectMonkByIdTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MonkMapperTest.updateMonk.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MonsterAnnotationTest.addMonster.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MonsterAnnotationTest.deleteMonster.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MonsterAnnotationTest.findAllMonster.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MonsterAnnotationTest.selectMonster.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MonsterAnnotationTest.updateMonster.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MonsterMapperTest.addMonster.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MonsterMapperTest.delMonster.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MonsterMapperTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MonsterMapperTest.f1.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MonsterMapperTest.findMonster.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MonsterMapperTest.findMonsterById.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MonsterMapperTest.findMonsterByIdAndSalary.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MonsterMapperTest.findMonsterByIdAndSalary_PrameterHashMap.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MonsterMapperTest.findMonsterByIdOrName.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MonsterMapperTest.findMonsterByMap.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MonsterMapperTest.findMonsterByName.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MonsterMapperTest.findMonsterByTrim.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MonsterMapperTest.gc.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.MonsterMapperTest.selectAllMonster.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MonsterMapperTest.selectMonster.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MonsterMapperTest.updateMonster.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.NativeApIInvoke.testDelete.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.NativeApIInvoke.testInsert.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.NativeApIInvoke.testSelectAllMonster.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.NativeApIInvoke.testSelectMonster.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.NativeApIInvoke.testUpdate.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.PersonMapperAnnotationTest.testSelectById.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.PersonMapperTest.testSelectById.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.PersonMapperTest.testSelectById2.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.PetMapperTest.insertPet.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.PetMapperTest.selectByIdTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserMapperTest.addUser.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserMapperTest.selectUser.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UserMapperTest.selectUserByIdAndUserName.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UsermappeTest.selectById.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.WifemapperTest.selectWifeById.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.view.getView.executor&quot;: &quot;Run&quot;,
+    &quot;Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.HSP_Mybatis [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.HSP_Mybatis [org.apache.maven.plugins:maven-clean-plugin:2.5:clean].executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;F:/java_resources/MyBatis_Project/01_project_start/HSP_Mybatis/husband-wife/src/main/resources&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;模块&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.keymap&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;,
+    &quot;应用程序.view.executor&quot;: &quot;Run&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="F:\java_resources\MyBatis_Project\01_project_start\HSP_Mybatis\husband-wife\src\main\resources" />
+      <recent name="F:\java_resources\MyBatis_Project\01_project_start\HSP_Mybatis\mybatis-mapping\src\main\resources" />
+      <recent name="F:\java_resources\MyBatis_Project\01_project_start\HSP_Mybatis\hero_homework\src\main\resources" />
+      <recent name="F:\java_resources\MyBatis_Project\01_project_start\HSP_Mybatis\dynamic-sql\src\test\java" />
+      <recent name="F:\java_resources\MyBatis_Project\01_project_start\HSP_Mybatis\dynamic-sql\src\main\java" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="F:\java_resources\MyBatis_Project\01_project_start" />
+    </key>
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="com.fhedu.mapper" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.fhedu.util" />
+      <recent name="com.fhedu.mapper" />
+      <recent name="com.fhedu.entity" />
+    </key>
+  </component>
+  <component name="RunManager" selected="JUnit.UsermappeTest.selectById">
+    <configuration name="HusbandTest.selectHusbandById" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="husband-wife" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.fhedu.mapper.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.fhedu.mapper" />
+      <option name="MAIN_CLASS_NAME" value="com.fhedu.mapper.HusbandTest" />
+      <option name="METHOD_NAME" value="selectHusbandById" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="PetMapperTest.insertPet" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="husband-wife" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.fhedu.mapper.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.fhedu.mapper" />
+      <option name="MAIN_CLASS_NAME" value="com.fhedu.mapper.PetMapperTest" />
+      <option name="METHOD_NAME" value="insertPet" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="PetMapperTest.selectByIdTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="husband-wife" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.fhedu.mapper.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.fhedu.mapper" />
+      <option name="MAIN_CLASS_NAME" value="com.fhedu.mapper.PetMapperTest" />
+      <option name="METHOD_NAME" value="selectByIdTest" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="UsermappeTest.selectById" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="husband-wife" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.fhedu.mapper.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.fhedu.mapper" />
+      <option name="MAIN_CLASS_NAME" value="com.fhedu.mapper.UsermappeTest" />
+      <option name="METHOD_NAME" value="selectById" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="WifemapperTest.selectWifeById" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="husband-wife" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.fhedu.mapper.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.fhedu.mapper" />
+      <option name="MAIN_CLASS_NAME" value="com.fhedu.mapper.WifemapperTest" />
+      <option name="METHOD_NAME" value="selectWifeById" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="JUnit.HusbandTest.selectHusbandById" />
+      <item itemvalue="JUnit.PetMapperTest.insertPet" />
+      <item itemvalue="JUnit.PetMapperTest.selectByIdTest" />
+      <item itemvalue="JUnit.UsermappeTest.selectById" />
+      <item itemvalue="JUnit.WifemapperTest.selectWifeById" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.UsermappeTest.selectById" />
+        <item itemvalue="JUnit.PetMapperTest.selectByIdTest" />
+        <item itemvalue="JUnit.PetMapperTest.insertPet" />
+        <item itemvalue="JUnit.WifemapperTest.selectWifeById" />
+        <item itemvalue="JUnit.HusbandTest.selectHusbandById" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-125ca727e0f0-intellij.indexing.shared.core-IU-243.24978.46" />
+        <option value="bundled-js-predefined-d6986cc7102b-76f8388c3a79-JavaScript-IU-243.24978.46" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="应用程序级" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="378e6a1d-b946-4b6a-801c-9ef8b62396b2" name="更改" comment="" />
+      <created>1754037691981</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1754037691981</updated>
+      <workItem from="1758447987758" duration="20834000" />
+      <workItem from="1759372208736" duration="421000" />
+      <workItem from="1759454205243" duration="36000" />
+      <workItem from="1759461329908" duration="17262000" />
+      <workItem from="1759742269079" duration="24000" />
+      <workItem from="1760013906819" duration="2533000" />
+      <workItem from="1760322239428" duration="22876000" />
+      <workItem from="1761008531775" duration="14900000" />
+      <workItem from="1761097026376" duration="15155000" />
+      <workItem from="1761138200563" duration="129000" />
+      <workItem from="1761836961433" duration="1479000" />
+      <workItem from="1762247456842" duration="1124000" />
+      <workItem from="1762395851007" duration="1361000" />
+      <workItem from="1762822770979" duration="19194000" />
+      <workItem from="1762911619906" duration="3233000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/HSP_Mybatis$MonkMapperTest_addMonk.ic" NAME="MonkMapperTest.addMonk 覆盖结果" MODIFIED="1759633594704" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true">
+      <FILTER>com.fhedu.mapper.*</FILTER>
+    </SUITE>
+  </component>
+</project>
